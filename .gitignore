@@ -1,9 +1,9 @@
 # ignored folders
-*.cache
-*.hw
-*.ip_user_files
-*.gens
-*.runs
-*.sim
-*.srcs
+*.cache/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.runs/
+*.sim/
+*.srcs/
 
